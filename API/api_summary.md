@@ -1,7 +1,7 @@
 
 # API Interaction Summary
 
-**Name:** Kartik Goyal  
+**Name:** Kartik Goel  
 **Roll Number:** 2601730437  
 **University:** KR Mangalam University  
 **Batch:** 2026–2030  
