@@ -1,16 +1,16 @@
 
 #!/bin/bash
 
-# Author: Kartik Goyal
-# Roll Number: 2601730460
+# Author: Kartik Goel
+# Roll Number: 2601730437
 # Purpose: Generate system information report
 
 echo "=========================================="
 echo "       SYSTEM INFORMATION REPORT"
 echo "=========================================="
 
-echo "Name        : Kartik Goyal"
-echo "Roll Number : 2601730460"
+echo "Name        : Kartik Goel"
+echo "Roll Number : 2601730437"
 echo "Date        : $(date)"
 
 echo
