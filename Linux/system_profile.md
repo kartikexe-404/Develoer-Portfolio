@@ -1,7 +1,7 @@
 # MacBook Air M5 – System Profile
 
-**Name:** Kartik Goyal 
-**Roll Number:** 2601730460   
+**Name:** Kartik Goel
+**Roll Number:** 2601730437
 **University:** KR Mangalam University  
 **Batch:** 2026–2030  
 
