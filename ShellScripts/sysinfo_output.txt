@@ -1,0 +1,22 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name        : Kartik Goyal
+Roll Number : 26017304260
+Date        :  Mon Nov 30 2026
+
+---------- CPU INFORMATION ----------
+CPU Model : Apple M5
+CPU Cores : 10 (4 Super + 6 Efficiency)
+
+---------- MEMORY INFORMATION ----------
+Total Memory : 16 GB Unified Memory
+Used Memory  : Actual usage to be verified
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+      - Actual process data required
+
+==========================================
+Report generated successfully.
+==========================================
