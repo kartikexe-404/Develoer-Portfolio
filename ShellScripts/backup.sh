@@ -2,7 +2,7 @@
 #!/bin/bash
 
 # Author: Kartik Goyal
-# Roll Number: 2601730460
+# Roll Number: 2601730437  
 # Purpose: Automated folder backup
 
 if [ "$#" -ne 1 ]; then
