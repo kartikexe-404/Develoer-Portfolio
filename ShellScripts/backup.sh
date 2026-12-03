@@ -1,7 +1,7 @@
 
 #!/bin/bash
 
-# Author: Kartik Goyal
+# Author: Kartik Goel
 # Roll Number: 2601730437  
 # Purpose: Automated folder backup
 
